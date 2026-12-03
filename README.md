@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0507-perfect-number](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0507-perfect-number) |
 | [1201-ugly-number-iii](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
