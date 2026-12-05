@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0520-detect-capital](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0520-detect-capital) |
 | [1202-smallest-string-with-swaps](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
@@ -92,4 +93,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0392-is-subsequence) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
