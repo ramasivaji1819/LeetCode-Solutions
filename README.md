@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0806-number-of-lines-to-write-string](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0806-number-of-lines-to-write-string) |
 | [1202-smallest-string-with-swaps](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0392-is-subsequence](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0520-detect-capital](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0520-detect-capital) |
+| [0806-number-of-lines-to-write-string](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0806-number-of-lines-to-write-string) |
 | [1202-smallest-string-with-swaps](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
