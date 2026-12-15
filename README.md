@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0507-perfect-number](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0507-perfect-number) |
 | [1201-ugly-number-iii](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -156,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
