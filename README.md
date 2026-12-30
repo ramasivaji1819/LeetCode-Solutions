@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -181,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ramasivaji1819/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
